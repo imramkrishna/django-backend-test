@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure--$u(fkvd*k548fuhkrpwf9s*w9m3lv2854javb1jd1*mrrg5%c
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['test2.ramkrishna.cloud', 'localhost', '127.0.0.1']
 
 
 # Application definition
